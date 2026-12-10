@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paras Jain | IT Support Engineer &amp; Junior Developer</title>
+<meta name="description" content="Portfolio of Paras Jain: IT support, data handling and software projects in Java, Python, JavaScript, C++, PHP and Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b1f;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--ink:#eef0ff;--mute:#a3a9d0;
+--a:#6d5dfc;--b:#00d4ff;--c:#ff5c8a;--d:#ffb547;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+radial-gradient(600px 400px at 85% 8%,rgba(109,93,252,.28),transparent 70%),
+radial-gradient(500px 380px at 5% 45%,rgba(0,212,255,.14),transparent 70%),
+radial-gradient(520px 400px at 90% 85%,rgba(255,92,138,.16),transparent 70%)}
+a{color:var(--b)}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:4px;padding:6px;border-radius:999px;background:rgba(14,18,48,.7);backdrop-filter:blur(14px);border:1px solid var(--line);max-width:calc(100% - 20px);overflow-x:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:.88rem;padding:7px 14px;border-radius:999px;white-space:nowrap;transition:.2s}
+nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
+
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;pointer-events:none}
+.hero a{pointer-events:auto}
+.hi{color:var(--b);font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(3rem,10vw,6.6rem);font-weight:800;line-height:1;letter-spacing:-.03em;background:linear-gradient(100deg,#fff 10%,var(--b) 45%,var(--a) 70%,var(--c));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:200% center}}
+.role{font:600 clamp(1.1rem,2.6vw,1.6rem)/1.3 Sora,sans-serif;margin:18px 0 14px;min-height:2.1em}
+.role span{color:var(--d)}
+.role i{display:inline-block;width:3px;height:1.1em;background:var(--b);vertical-align:-3px;margin-left:3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{max-width:600px;color:var(--mute);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--panel);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:linear-gradient(120deg,var(--a),var(--b));border:0;color:#050816;box-shadow:0 10px 30px -8px var(--a)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-40px;position:relative}
+.stat{padding:20px;border-radius:18px;background:rgba(18,22,56,.8);backdrop-filter:blur(10px);border:1px solid var(--line);text-align:center}
+.stat b{display:block;font:800 2.4rem/1 Sora,sans-serif;background:linear-gradient(120deg,var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mute);font-size:.92rem}
+
+section{padding:88px 0 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:8px 0 30px;max-width:560px}
+
+.marq{overflow:hidden;margin:0 -22px;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:mv 38s linear infinite}
+.marq.r .track{animation-direction:reverse;animation-duration:46s;margin-top:12px}
+.marq:hover .track{animation-play-state:paused}
+@keyframes mv{to{transform:translateX(-50%)}}
+.sk{padding:10px 20px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-weight:700;white-space:nowrap}
+.sk::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--k,var(--b));margin-right:10px;box-shadow:0 0 12px var(--k,var(--b))}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;perspective:1000px}
+.card{--g1:var(--a);--g2:var(--b);position:relative;padding:24px;border-radius:22px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;overflow:hidden;transform-style:preserve-3d;transition:transform .15s ease-out,border-color .3s}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--g1),var(--g2))}
+.card::after{content:"";position:absolute;width:220px;height:220px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(var(--g1),transparent 70%);opacity:.28;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:var(--g2)}
+.card:hover::after{opacity:.55}
+.ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--g1),var(--g2));font:800 1rem Sora,sans-serif;color:#050816}
+.card h3{font-size:1.2rem}
+.card p{margin:0;color:var(--mute);font-size:.95rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--ink)}
+.lk{display:flex;gap:16px;font-weight:700;font-size:.93rem}
+.lk a{text-decoration:none;border-bottom:2px solid var(--g2)}
+.c2{--g1:var(--c);--g2:var(--d)}.c3{--g1:var(--d);--g2:var(--c)}.c4{--g1:var(--b);--g2:var(--a)}.c5{--g1:#37e6a0;--g2:var(--b)}.c6{--g1:var(--a);--g2:var(--c)}
+
+.tl{position:relative;padding-left:34px;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:2px;background:linear-gradient(var(--b),var(--a),var(--c))}
+.job{position:relative;padding:22px 24px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.job::before{content:"";position:absolute;left:-33px;top:26px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--b);box-shadow:0 0 14px var(--b)}
+.job h3{font-size:1.2rem}
+.org{color:var(--b);font-weight:700;margin:2px 0 10px}
+.job ul{margin:0;padding-left:20px;color:var(--mute)}
+.job li{margin-bottom:5px}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.box{padding:24px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.box h3{font-size:1.05rem;margin-bottom:12px;color:var(--d)}
+.box ul{margin:0;padding-left:20px;color:var(--mute)}
+.box li{margin-bottom:6px}.box b{color:var(--ink)}
+.cert{display:flex;flex-wrap:wrap;gap:8px}
+.cert span{padding:6px 14px;border-radius:10px;font-weight:700;font-size:.88rem;background:linear-gradient(120deg,rgba(109,93,252,.3),rgba(0,212,255,.2));border:1px solid var(--line)}
+
+footer{margin-top:100px;padding:80px 0 40px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(180deg,transparent,rgba(109,93,252,.22))}
+footer h2{font-size:clamp(2rem,6vw,3.8rem)}
+footer p{color:var(--mute);margin:14px auto 28px;max-width:520px}
+footer .btns{justify-content:center}
+.small{font-size:.86rem;margin-top:40px!important}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--a),var(--b),var(--c))}
+.card .glow{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.14),transparent 60%)}
+.card:hover .glow{opacity:1}
+.term{margin-top:34px;max-width:620px;border-radius:14px;background:rgba(8,11,31,.75);backdrop-filter:blur(8px);border:1px solid var(--line);font:.88rem/1.7 ui-monospace,Consolas,monospace;overflow:hidden;pointer-events:auto}
+.term .tb{display:flex;gap:7px;padding:10px 14px;background:rgba(255,255,255,.06)}
+.term .tb i{width:11px;height:11px;border-radius:50%;background:var(--c)}.term .tb i:nth-child(2){background:var(--d)}.term .tb i:nth-child(3){background:#37e6a0}
+.term pre{margin:0;padding:14px 18px;color:var(--mute);white-space:pre-wrap}
+.term b{color:var(--b)}.term u{text-decoration:none;color:var(--d)}
+.abt{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:stretch}
+.abt .box p{margin:0 0 14px;color:var(--mute)}
+.svc{display:grid;gap:14px}
+.sv{display:flex;gap:16px;padding:18px 20px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.sv .ic{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;background:linear-gradient(135deg,var(--a),var(--b))}
+.sv h3{font-size:1.02rem;margin-bottom:2px}.sv p{margin:0;color:var(--mute);font-size:.92rem}
+.feat{margin:0;padding-left:18px;color:var(--mute);font-size:.88rem}
+.feat li{margin-bottom:3px}
+.cn{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:22px;color:var(--mute);font-size:.95rem}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<nav aria-label="Main">
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="hi">Hello, I’m</p>
+    <h1>Paras Jain</h1>
+    <p class="role" aria-label="IT Support Engineer, Junior Developer, Data Specialist"><span id="typ"></span><i></i></p>
+    <p class="lead">I fix desktops, handle data with care and build small, working software in Java, Python, JavaScript, C++, PHP and Android. Currently pursuing my BCA.</p>
+    <div class="btns">
+      <a class="btn p" href="Paras_Jain_Resume.pdf" download="Paras_Jain_Resume.pdf">Download Resume</a>
+      <a class="btn" href="https://github.com/paras110093-sketch">View GitHub</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+    <div class="term" aria-hidden="true"><div class="tb"><i></i><i></i><i></i></div>
+<pre><b>paras@portfolio</b>:~$ whoami
+<u>IT support + developer + data handling</u>
+<b>paras@portfolio</b>:~$ ls skills/
+java  python  javascript  c++  php  android  networking  hardware
+<b>paras@portfolio</b>:~$ status
+<u>Open to work. Ready from day one.</u></pre></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="stats">
+    <div class="stat"><b data-n="6">0</b><span>Projects built</span></div>
+    <div class="stat"><b data-n="2">0</b><span>Companies worked at</span></div>
+    <div class="stat"><b data-n="8">0</b><span>Certifications</span></div>
+    <div class="stat"><b data-n="6">0</b><span>Programming languages</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="sub">Who I am and what I can do for your team.</p>
+    <div class="abt">
+      <div class="box">
+        <h3>Summary</h3>
+        <p>I am an IT professional with hands-on experience in desktop support and data handling at two Noida-based companies. I build small, working software in Java, Python, JavaScript, C/C++, HTML/CSS, PHP and Android, and I hold certifications in cyber security, SEO, digital marketing and AI.</p>
+        <p>I am currently pursuing my BCA and looking for an IT support, developer or data role where I can contribute from day one.</p>
+        <h3>Strengths</h3>
+        <div class="cert"><span>Clear communication</span><span>Quick learner</span><span>Team player</span><span>Honest &amp; dedicated</span><span>Accepts challenges</span></div>
+      </div>
+      <div class="svc">
+        <div class="sv"><div class="ic">🛠</div><div><h3>Technical support</h3><p>Hardware and troubleshooting, networking and internet, Windows setup and updates.</p></div></div>
+        <div class="sv"><div class="ic">💻</div><div><h3>Software development</h3><p>Web and Android apps, cyber security basics, SEO and Google Analytics.</p></div></div>
+        <div class="sv"><div class="ic">📊</div><div><h3>Data management</h3><p>Accurate data entry and records, MS Office and Tally reporting.</p></div></div>
+        <div class="sv"><div class="ic">🎨</div><div><h3>Design and digital</h3><p>CorelDraw and Photoshop for graphics, plus digital marketing fundamentals.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">Technologies and tools I work with. Hover to pause.</p>
+    <div class="marq"><div class="track" id="m1"></div></div>
+    <div class="marq r"><div class="track" id="m2"></div></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">Six projects across web, Python, Java, C++, PHP and Android. Source code for each is on GitHub.</p>
+    <div class="grid">
+
+      <article class="card"><span class="glow"></span>
+        <div class="ic">JS</div><h3>Helpdesk Ticket Tracker</h3>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <p>A web app to log IT support tickets by category and priority, with Resolve/Reopen, search, filters and live counts. Works on phones and supports dark mode.</p>
+        <ul class="feat"><li>Categories: Hardware, Software, Network, Account</li><li>Resolve, Reopen and Delete options</li><li>Saves data in the browser with localStorage</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/helpdesk-ticket-tracker">GitHub</a></div>
+      </article>
+
+      <article class="card c2"><span class="glow"></span>
+        <div class="ic">Py</div><h3>IT Asset Manager</h3>
+        <div class="tags"><span>Python</span><span>JavaScript</span></div>
+        <p>Tracks computers, printers and other IT equipment with search, status updates, summary counts and a duplicate serial number check. Includes a Python version and a mobile web version.</p>
+        <ul class="feat"><li>Type, model, serial number, assigned person, status</li><li>Status: In use, In stock, Under repair, Retired</li><li>Python version saves to CSV; web version exports CSV</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/it-asset-manager">GitHub</a></div>
+      </article>
+
+      <article class="card c3"><span class="glow"></span>
+        <div class="ic">Jv</div><h3>Employee Manager</h3>
+        <div class="tags"><span>Java</span></div>
+        <p>A console application to add, search and delete employee records, with input validation, a salary report and file storage using Java collections and exception handling.</p>
+        <ul class="feat"><li>Salary report: total, average and highest salary</li><li>Java classes, collections and exception handling</li><li>CSV file storage</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/java-employee-manager">GitHub</a></div>
+      </article>
+
+      <article class="card c4"><span class="glow"></span>
+        <div class="ic">C+</div><h3>Log Analyzer</h3>
+        <div class="tags"><span>C++</span></div>
+        <p>A command-line tool that reads system log files and reports INFO, WARNING and ERROR counts, the most common errors, errors per day and the last error.</p>
+        <ul class="feat"><li>Skips invalid lines</li><li>Can save the report to a text file</li><li>Built with C++17 (fstream, map, vector)</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/log-analyzer">GitHub</a></div>
+      </article>
+
+      <article class="card c5"><span class="glow"></span>
+        <div class="ic">Ph</div><h3>IT Complaint Portal</h3>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+        <p>A web application where employees report IT problems and the support team tracks them to resolution. Uses PDO prepared statements and output escaping for security.</p>
+        <ul class="feat"><li>Status: Open, In Progress, Resolved</li><li>Search, filter and summary counts</li><li>Responsive Bootstrap 5 interface</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/php-it-complaint-portal">GitHub</a></div>
+      </article>
+
+      <article class="card c6"><span class="glow"></span>
+        <div class="ic">An</div><h3>IT Helpdesk Android App</h3>
+        <div class="tags"><span>Java</span><span>Android</span><span>SQLite</span></div>
+        <p>An Android app to log IT tickets with priority and move them through Open, In Progress and Resolved. Built with RecyclerView and a local SQLite database.</p>
+        <ul class="feat"><li>Search, status filter and summary counts</li><li>Delete confirmation dialog</li><li>SQLiteOpenHelper with XML layouts</li></ul>
+        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/android-helpdesk-app">GitHub</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">Work experience at two Noida-based companies.</p>
+    <div class="tl">
+      <div class="job">
+        <h3>Desktop Support Engineer</h3>
+        <p class="org">LRS Service Pvt Ltd, Noida Sec-62</p>
+        <ul>
+          <li>Resolved hardware, software and peripheral issues for desktop and laptop users with prompt first-level support.</li>
+          <li>Installed, configured and updated operating systems, MS Office and business applications.</li>
+          <li>Diagnosed network and internet connectivity problems, keeping systems running with minimal downtime.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Data Handling Executive</h3>
+        <p class="org">Blissful Emerging Technologies Pvt Ltd, Noida Sec-8</p>
+        <ul>
+          <li>Managed data entry, updating and maintenance of company records with a strong focus on accuracy.</li>
+          <li>Organised and verified data so files stayed complete, clean and easy to retrieve.</li>
+          <li>Processed and reported data using MS Office and delivered work within deadlines.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education &amp; Certifications</h2>
+    <p class="sub">Formal education and professional training.</p>
+    <div class="two">
+      <div class="box">
+        <h3>Education</h3>
+        <ul>
+          <li><b>BCA</b> (Bachelor of Computer Applications), pursuing</li>
+          <li><b>Advanced Diploma in Computer Science Engineering</b>, Arunachal University</li>
+          <li><b>Advanced Diplomas</b> (Milt): Computer Application, Computer Programming, Android App Development</li>
+          <li><b>Advanced Diploma in Aviation Aircraft Maintenance</b>, IALTA</li>
+          <li><b>12th</b> CBSE, 2023 &nbsp;|&nbsp; <b>10th</b> CBSE, 2021</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Certifications</h3>
+        <div class="cert"><span>Cyber Security</span><span>PHP</span><span>Bootstrap</span><span>SEO</span><span>Google Analytics</span><span>Digital Marketing Fundamentals</span><span>Artificial Intelligence</span><span>Tally</span></div>
+        <h3 style="margin-top:22px">Languages</h3>
+        <div class="cert"><span>Hindi</span><span>English</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p>I am looking for an IT support, junior developer or data role. Feel free to reach out.</p>
+    <div class="btns">
+      <a class="btn p" href="mailto:pj4404535@gmail.com">pj4404535@gmail.com</a>
+      <a class="btn" href="tel:+918368107839">Call +91 83681 07839</a>
+      <a class="btn" href="https://wa.me/918368107839" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="Paras_Jain_Resume.pdf" download="Paras_Jain_Resume.pdf">Resume</a>
+      <a class="btn" href="https://github.com/paras110093-sketch">GitHub</a>
+    </div>
+    <p class="small">Dilshad Garden, Delhi &nbsp;|&nbsp; &copy; Paras Jain</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+/* skills marquee */
+var cols=["#6d5dfc","#00d4ff","#ff5c8a","#ffb547","#37e6a0"];
+function fill(id,list){var h="";for(var r=0;r<2;r++)list.forEach(function(s,i){h+='<span class="sk" style="--k:'+cols[i%5]+'">'+s+'</span>'});document.getElementById(id).innerHTML=h}
+fill("m1",["Java","Python","JavaScript","C","C++","PHP","HTML","CSS","Bootstrap","Android","SQLite","MySQL"]);
+fill("m2",["Computer Hardware","Networking","Windows","Troubleshooting","MS Office","Tally","CorelDraw","Photoshop","SEO","Google Analytics","Digital Marketing","Cyber Security basics","AI fundamentals"]);
+
+/* typing role */
+var roles=["IT Support Engineer","Junior Developer","Data Specialist"],t=document.getElementById("typ");
+if(rm){t.textContent=roles.join(" | ")}else{var ri=0,ci=0,del=false;(function tick(){var w=roles[ri];ci+=del?-1:1;t.textContent=w.slice(0,ci);var d=del?35:70;
+if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}setTimeout(tick,d)})()}
+
+/* counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var n=+e.target.dataset.n,i=0;
+if(rm){e.target.textContent=n;return}var iv=setInterval(function(){i++;e.target.textContent=i;if(i>=n)clearInterval(iv)},110)})},{threshold:.6});
+document.querySelectorAll("[data-n]").forEach(function(el){io.observe(el)});
+
+/* 3D tilt on cards (responds to pointer) */
+if(!rm)document.querySelectorAll(".card").forEach(function(c){
+c.addEventListener("pointermove",function(e){if(e.pointerType==="touch")return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+c.style.transform="rotateY("+x*9+"deg) rotateX("+(-y*9)+"deg) translateZ(6px)"});
+c.addEventListener("pointerleave",function(){c.style.transform=""})});
+
+/* scroll progress */
+var bar=document.getElementById("bar");addEventListener("scroll",function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+/* network canvas */
+var cv=document.getElementById("net"),cx=cv.getContext("2d"),W,H,P=[],m={x:-999,y:-999},cl=["#6d5dfc","#00d4ff","#ff5c8a","#ffb547"];
+function size(){var dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+var n=Math.round(Math.min(90,W*H/14000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,r:Math.random()*2+1.2,c:cl[i%4]})}
+size();addEventListener("resize",size);
+cv.parentNode.addEventListener("pointermove",function(e){var r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+cv.parentNode.addEventListener("pointerleave",function(){m.x=m.y=-999});
+function draw(){cx.clearRect(0,0,W,H);
+for(var i=0;i<P.length;i++){var p=P[i];
+if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+var dx=p.x-m.x,dy=p.y-m.y,d=Math.sqrt(dx*dx+dy*dy);if(d<130){p.x+=dx/d*1.6;p.y+=dy/d*1.6}}
+for(var j=i+1;j<P.length;j++){var q=P[j],ax=p.x-q.x,ay=p.y-q.y,dd=ax*ax+ay*ay;
+if(dd<14400){cx.strokeStyle="rgba(120,160,255,"+(.28*(1-dd/14400))+")";cx.lineWidth=1;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
+var mx=p.x-m.x,my=p.y-m.y;if(mx*mx+my*my<32400){cx.strokeStyle="rgba(0,212,255,.55)";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(m.x,m.y);cx.stroke()}
+cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=10;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();cx.shadowBlur=0}
+if(!rm)requestAnimationFrame(draw)}
+draw();
+})();
+</script>
+</body>
+</html>
