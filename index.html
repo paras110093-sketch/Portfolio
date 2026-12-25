@@ -99,7 +99,23 @@ footer p{color:var(--mute);margin:14px auto 28px;max-width:520px}
 footer .btns{justify-content:center}
 .small{font-size:.86rem;margin-top:40px!important}
 
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18px,-14px) scale(1.06)}}
+body::before{animation:drift 16s ease-in-out infinite}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero .hi{animation:fadeUp .6s ease both}
+.hero h1{animation:flow 7s linear infinite,fadeUp .75s .08s ease both}
+.hero .role{animation:fadeUp .75s .18s ease both}
+.hero .lead{animation:fadeUp .75s .26s ease both}
+.hero .btns{animation:fadeUp .75s .34s ease both}
+.hero .term{animation:fadeUp .85s .42s ease both}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.lk{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:.9rem;margin-top:4px}
+.lk a{text-decoration:none;border-bottom:2px solid var(--g2);padding:6px 2px}
+.lk a.demo{border:0;padding:8px 14px;border-radius:10px;background:linear-gradient(120deg,var(--g1),var(--g2));color:#050816;font-weight:800;box-shadow:0 8px 20px -8px var(--g1);transition:transform .2s,box-shadow .2s}
+.lk a.demo:hover{transform:translateY(-2px);box-shadow:0 12px 26px -6px var(--g2)}
+.lk a.gh{padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);transition:border-color .2s,transform .2s}
+.lk a.gh:hover{border-color:var(--g2);transform:translateY(-2px)}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--a),var(--b),var(--c))}
 .card .glow{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.14),transparent 60%)}
 .card:hover .glow{opacity:1}
@@ -186,7 +202,7 @@ java  python  javascript  c++  php  android  networking  hardware
 
   <section id="projects">
     <h2>Projects</h2>
-    <p class="sub">Six projects across web, Python, Java, C++, PHP and Android. Source code for each is on GitHub.</p>
+    <p class="sub">Six projects across web, Python, Java, C++, PHP and Android — each with a Live Demo and GitHub source code.</p>
     <div class="grid">
 
       <article class="card"><span class="glow"></span>
@@ -194,7 +210,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
         <p>A web app to log IT support tickets by category and priority, with Resolve/Reopen, search, filters and live counts. Works on phones and supports dark mode.</p>
         <ul class="feat"><li>Categories: Hardware, Software, Network, Account</li><li>Resolve, Reopen and Delete options</li><li>Saves data in the browser with localStorage</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/helpdesk-ticket-tracker">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/helpdesk-ticket-tracker/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/helpdesk-ticket-tracker">GitHub</a></div>
       </article>
 
       <article class="card c2"><span class="glow"></span>
@@ -202,7 +218,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>Python</span><span>JavaScript</span></div>
         <p>Tracks computers, printers and other IT equipment with search, status updates, summary counts and a duplicate serial number check. Includes a Python version and a mobile web version.</p>
         <ul class="feat"><li>Type, model, serial number, assigned person, status</li><li>Status: In use, In stock, Under repair, Retired</li><li>Python version saves to CSV; web version exports CSV</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/it-asset-manager">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/it-asset-manager/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/it-asset-manager">GitHub</a></div>
       </article>
 
       <article class="card c3"><span class="glow"></span>
@@ -210,7 +226,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>Java</span></div>
         <p>A console application to add, search and delete employee records, with input validation, a salary report and file storage using Java collections and exception handling.</p>
         <ul class="feat"><li>Salary report: total, average and highest salary</li><li>Java classes, collections and exception handling</li><li>CSV file storage</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/java-employee-manager">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/java-employee-manager/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/java-employee-manager">GitHub</a></div>
       </article>
 
       <article class="card c4"><span class="glow"></span>
@@ -218,7 +234,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>C++</span></div>
         <p>A command-line tool that reads system log files and reports INFO, WARNING and ERROR counts, the most common errors, errors per day and the last error.</p>
         <ul class="feat"><li>Skips invalid lines</li><li>Can save the report to a text file</li><li>Built with C++17 (fstream, map, vector)</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/log-analyzer">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/log-analyzer/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/log-analyzer">GitHub</a></div>
       </article>
 
       <article class="card c5"><span class="glow"></span>
@@ -226,7 +242,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
         <p>A web application where employees report IT problems and the support team tracks them to resolution. Uses PDO prepared statements and output escaping for security.</p>
         <ul class="feat"><li>Status: Open, In Progress, Resolved</li><li>Search, filter and summary counts</li><li>Responsive Bootstrap 5 interface</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/php-it-complaint-portal">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/php-it-complaint-portal/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/php-it-complaint-portal">GitHub</a></div>
       </article>
 
       <article class="card c6"><span class="glow"></span>
@@ -234,7 +250,7 @@ java  python  javascript  c++  php  android  networking  hardware
         <div class="tags"><span>Java</span><span>Android</span><span>SQLite</span></div>
         <p>An Android app to log IT tickets with priority and move them through Open, In Progress and Resolved. Built with RecyclerView and a local SQLite database.</p>
         <ul class="feat"><li>Search, status filter and summary counts</li><li>Delete confirmation dialog</li><li>SQLiteOpenHelper with XML layouts</li></ul>
-        <div class="lk"><a target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/android-helpdesk-app">GitHub</a></div>
+        <div class="lk"><a class="demo" target="_blank" rel="noopener" href="https://paras110093-sketch.github.io/android-helpdesk-app/">Live Demo ↗</a><a class="gh" target="_blank" rel="noopener" href="https://github.com/paras110093-sketch/android-helpdesk-app">GitHub</a></div>
       </article>
 
     </div>
@@ -307,7 +323,7 @@ java  python  javascript  c++  php  android  networking  hardware
 
 <script>
 (function(){
-var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var rm=false;
 
 /* skills marquee */
 var cols=["#6d5dfc","#00d4ff","#ff5c8a","#ffb547","#37e6a0"];
@@ -344,13 +360,19 @@ cv.parentNode.addEventListener("pointerleave",function(){m.x=m.y=-999});
 function draw(){cx.clearRect(0,0,W,H);
 for(var i=0;i<P.length;i++){var p=P[i];
 if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
-var dx=p.x-m.x,dy=p.y-m.y,d=Math.sqrt(dx*dx+dy*dy);if(d<130){p.x+=dx/d*1.6;p.y+=dy/d*1.6}}
+var dx=p.x-m.x,dy=p.y-m.y,d=Math.sqrt(dx*dx+dy*dy);if(d>0&&d<130){p.x+=dx/d*1.6;p.y+=dy/d*1.6}}
 for(var j=i+1;j<P.length;j++){var q=P[j],ax=p.x-q.x,ay=p.y-q.y,dd=ax*ax+ay*ay;
 if(dd<14400){cx.strokeStyle="rgba(120,160,255,"+(.28*(1-dd/14400))+")";cx.lineWidth=1;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
 var mx=p.x-m.x,my=p.y-m.y;if(mx*mx+my*my<32400){cx.strokeStyle="rgba(0,212,255,.55)";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(m.x,m.y);cx.stroke()}
 cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=10;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();cx.shadowBlur=0}
 if(!rm)requestAnimationFrame(draw)}
 draw();
+/* scroll reveal */
+var rvEls=document.querySelectorAll(".stat,.box,.sv,.card,.job,section h2,section .sub");
+rvEls.forEach(function(el,idx){el.classList.add("rv");el.style.transitionDelay=((idx%4)*70)+"ms"});
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("on");rio.unobserve(e.target)})},{threshold:.08,rootMargin:"0px 0px -30px 0px"});
+rvEls.forEach(function(el){rio.observe(el)});
+setTimeout(function(){rvEls.forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add("on")})},200);
 })();
 </script>
 </body>
